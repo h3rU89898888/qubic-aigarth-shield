@@ -95,11 +95,3 @@ All components communicate through a strict binary schema (**FlatBuffers**) inte
 
 ---
 
-### GitHub rendering notes
-
-- Save this content as **`README.md`** at the repository root, or as another file ending in `.md`.
-- The architecture diagram uses **Mermaid**, which GitHub renders in Markdown previews.
-- Tables use GitHub Flavored Markdown rather than pasted Word/HTML tables.
-- GitHub Markdown preserves headings, lists, code formatting, and diagrams, but **does not reproduce Word's page layout, fonts, or exact column widths**.
-- Figures such as `<2%` CPU overhead, sub-second target ticks, 0 QU, and the security guarantees are **architecture claims or targets**, not verified benchmarks in this document.
-
