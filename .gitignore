@@ -1,0 +1,63 @@
+# ==========================================
+# 1. SECRETS & ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+wallet.json
+seed.txt
+credentials.json
+
+# ==========================================
+# 2. RUST (Neptune Cash / VELUM)
+# ==========================================
+/target
+**/*.rs.bk
+rustup-init
+Cargo.lock
+
+# ==========================================
+# 3. C / C++ & CMAKE (Qubic Aigarth Shield)
+# ==========================================
+/build
+/cmake-build-*
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dylib
+*.dll
+
+# ==========================================
+# 4. JAVASCRIPT / TYPESCRIPT / EVM / HEDERA
+# ==========================================
+node_modules/
+dist/
+.next/
+out/
+cache/
+artifacts/
+typechain-types/
+
+# ==========================================
+# 5. PYTHON (AI Agent / Automation Scripts)
+# ==========================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ==========================================
+# 6. OS & IDE / EDITOR FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
